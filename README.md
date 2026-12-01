@@ -20,7 +20,7 @@ doi:
 
 Rest of the relevant data is presented in the paper's supplementary files and data section. 
 
-## Scripts for:
+## Data analysis scripts:
 
 1. [Processing images]()
 
@@ -30,4 +30,16 @@ Rest of the relevant data is presented in the paper's supplementary files and da
 
 4. [Bayesian meta-analysis with MASH]()
 
-5. [Synteny between setaria and sorghum and determining syntenically conserved QTL]()
+5. [Synteny between setaria and sorghum]() and [determining syntenically conserved QTL]()
+
+6. [Permutation analysis for FDR]()
+
+7. [Preparing transcripts]() and running [eQTL mapping]()
+
+8. [LD decay]()
+
+9. 
+
+
+## Figure generating scripts
+
