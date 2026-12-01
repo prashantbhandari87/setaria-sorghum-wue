@@ -26,14 +26,9 @@ dat1 <- dat1 %>%
     number = as.numeric(str_extract(file, "(?<=_)\\d{4}(?=\\.bin\\.gz$)"))
   ) 
 
-
-# Assuming your data is stored in a data frame called 'dat1'
-
-# Step size and window size
 step_size <- 200000
 window_size <- 1000000
 
-# Calculate the positions for each window
 dat1$position <- (dat1$number - 1) * step_size + window_size/2
 dat1 <- dat1 %>%
   fmutate(distance.mb=distance/1e6,
