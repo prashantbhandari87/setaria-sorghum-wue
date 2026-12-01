@@ -13,9 +13,9 @@ link to data:
 
 We then used [plantcv](https://github.com/danforthcenter/plantcv) to generate traits like biomass accumulation, height, and many more. 
 
-1. [*Setaria* plantcv traits](<insert-link/>) generated from this script
+1. [*Setaria* plantcv traits](<insert-link/>) generated from [this script]()
 
-2. [*Sorghum* plantcv traits](<insert-link/>) generated from this script
+2. [*Sorghum* plantcv traits](<insert-link/>) generated from [this script]()
 
 
 
@@ -23,5 +23,8 @@ We then added automated watering-and weighing data from Danforth's Bellwether
 Phenotyping facility to estimate plant water use efficiency at population scale.
 
 To dissect the genetic basis of water use efficiency traits, we linked these phenotypes to genotype data obtained from previously published mapping panels. Specifically, [Setaria diversity panel](10.1038/s41587-020-0681-2) for Setaria and [Sorghum Bioenergy Association panel](https://doi.org/10.1534/genetics.115.183947) for Sorghum. 
-Despite combining this unprecedented scale of data and running, we identified limited set of polymorphisms that were significant after bonferroni correction. See [Supplementary tables ](<link/>)
+Despite combining this unprecedented scale of data and running, we identified limited set of polymorphisms that were significant after bonferroni correction. See [Supplementary tables ](<link/>), generated from [a gwas script](https://github.com/prashantbhandari87/wue-plant/blob/main/SCRIPTS/2.run_GWAS.R) run in an aws cluster.
+To aggregate effects across conditions, we used [MASH](https://pmc.ncbi.nlm.nih.gov/articles/PMC6309609/#:~:text=10.1038/s41588%2D018%2D0268%2D8), a bayesian meta-analysis method, as explained in [Stephens 2023](https://stephenslab.github.io/mashr/articles/eQTL_outline.html), using this [script](https://github.com/prashantbhandari87/wue-plant/blob/main/SCRIPTS/3.run_MASH2.R).
+
+
 
