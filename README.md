@@ -91,8 +91,7 @@ For each trait, 1,000 permutations of the synteny workflow are run, each using r
  
 | Data | Location |
 |---|---|
-| Phenotype data (processed) | `RAW-DATA/` <!-- TODO: confirm what is included --> |
-| Bellwether images and raw weights | <!-- TODO: e.g. Zenodo / CyVerse / Danforth DOI --> |
+| Bellwether images and plantcv traits | <!-- TODO: e.g. Zenodo / CyVerse / Danforth DOI --> |
 | Setaria genotypes (SDP) | Mamidi et al. (2020) |
 | Sorghum genotypes (BAP) | Brenton et al. (2016) |
 | Sorghum genotypes (Gates) | Morris et al. (2026) |
@@ -116,6 +115,3 @@ Machine-readable citation metadata is in [`citation.cff`](citation.cff). GitHub'
  
 See [`LICENSE`](LICENSE). <!-- TODO: state license name, e.g. MIT / GPL-3 -->
  
-## Contact
- 
-Prashant Bhandari: <!-- TODO: email --> · Issues and questions: please open a [GitHub issue](../../issues).
