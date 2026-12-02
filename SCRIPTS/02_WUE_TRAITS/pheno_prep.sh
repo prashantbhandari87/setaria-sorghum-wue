@@ -11,7 +11,7 @@
 
 
 micromamba activate sorghum-env
-Rscript prepare_pheno.R > output.txt 2> errors.txt
+Rscript 1.pheno_prep.R > output.txt 2> errors.txt
 
 ## END ACTUAL CODE
 
