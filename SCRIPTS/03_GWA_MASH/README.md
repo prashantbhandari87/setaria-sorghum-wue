@@ -25,8 +25,8 @@ Rscript 2.run_GWAS.R -b /path/to/bedfile -f /path/to/famfile\
 All datasets: fill in `DATASETS` in `run_gwas.sh`, then run it from this folder:
 
 ```bash
-bash run_gwas.sh dryrun   # print the commands without running them
-bash run_gwas.sh
+ ./run_gwas.sh dryrun   # print the commands without running them
+./run_gwas.sh
 ```
 
 Each trait produces `<projectcode><trait>_gwas.arrow` containing chromosome, position, effect estimate, standard error, and −log₁₀ p-value.
@@ -53,8 +53,8 @@ Rscript 3.run_MASH2.R -d /path/to/gwas_outputs -f "height.*_gwas.arrow$" \
 All traits: fill in `TRAITS` in `run_mash.sh`, then run it from this folder:
 
 ```bash
-bash run_mash.sh dryrun   # print the commands without running them
-bash run_mash.sh
+ ./run_mash.sh dryrun   # print the commands without running them
+./run_mash.sh
 ```
 
 For each chromosome, the outputs are `<outname><chr>.rds` (strong-signal SNP set), `<outname><chr>m.rds` (fitted MASH model), and `<outname><chr>m2.rds` (posterior results for the strong SNPs). Alternatively, all chromosomes can also be run together. Both approach led to the same result, however extensively hasnt been tested. chromosome wide maybe more suitable when dataset is too big and model fitting takes too long. 
