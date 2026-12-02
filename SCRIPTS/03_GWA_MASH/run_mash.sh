@@ -1,18 +1,20 @@
 #!/bin/bash
-## BEGIN PBS SETTINGS: Note PBS lines MUST start with #
-#PBS -N mash
-#PBS -V -j oe -o mash.qlog
-#PBS -P baxter
-#PBS -q normal
-#PBS -l nodes=1,instance_type=t3.xlarge,spot_price=auto
-#PBS -l system_metrics=true
-## END PBS SETTINGS
-## BEGIN ACTUAL CODE
-
 
 micromamba activate sorghum-env
-Rscript 3.run_MASH2.R --csv_dir "/shares/baxter/users/pbhandari/MASH_FILES" --filepattern "*.arrow$" --outname "mash_height" -c 10 -r "snps_random.csv"
 
+TRAITS=(
+  "mash_height      /path/to/gwas_outputs   height.*_gwas.arrow$"
+  "mash_biomass     /path/to/gwas_outputs   biomass.*_gwas.arrow$"
+  "mash_water_used  /path/to/gwas_outputs   water.*_gwas.arrow$"
+  "mash_wue_resid   /path/to/gwas_outputs   WUE.*_gwas.arrow$"
+)
 
-## END ACTUAL CODE
+for trait in "${TRAITS[@]}"; do
+  read -r outname dir pattern <<< "$trait"
+  if [ "$1" = "dryrun" ]; then
+    echo Rscript 3.run_MASH2.R -d "$dir" -f "$pattern" -o "$outname" -c 10 -r /path/to/snps_random.csv
+  else
+    Rscript 3.run_MASH2.R -d "$dir" -f "$pattern" -o "$outname" -c 10 -r /path/to/snps_random.csv > "${outname}_output.txt" 2> "${outname}_errors.txt"
+  fi
+done
 

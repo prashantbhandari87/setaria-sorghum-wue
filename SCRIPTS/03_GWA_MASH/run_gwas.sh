@@ -1,18 +1,19 @@
 #!/bin/bash
-## BEGIN PBS SETTINGS: Note PBS lines MUST start with #
-#PBS -N tm021_pcvr
-#PBS -V -j oe -o gwas.qlog
-#PBS -P baxter
-#PBS -q normal
-#PBS -l nodes=1,instance_type=t3.xlarge,spot_price=auto
-#PBS -l system_metrics=true
-## END PBS SETTINGS
-## BEGIN ACTUAL CODE
-
 
 micromamba activate sorghum-env
-Rscript 2.run_GWAS.R  -b "/shares/baxter/users/pbhandari/TM_SORGHUM/TM021/gwas/rawdata/TM021.bed" -f "/shares/baxter/users/pbhandari/TM_SORGHUM/TM021/gwas/rawdata/TM021.fam" -p "/scratch/myFolder/shares/baxter/users/pbhandari/TM_SORGHUM/TM021/CSV/TM021_T30_median_traits.csv" -c 300 -o "TM021_T30_nov"
 
+DATASETS=(
+  "TM021_T100   /path/to/TM021.bed   /path/to/TM021.fam   /path/to/TM021_T100_median_traits.csv"
+  "TM021_T30    /path/to/TM021.bed   /path/to/TM021.fam   /path/to/TM021_T30_median_traits.csv"
+  "TM022_T100   /path/to/TM022.bed   /path/to/TM022.fam   /path/to/TM022_T100_median_traits.csv"
+  "TM022_T30    /path/to/TM022.bed   /path/to/TM022.fam   /path/to/TM022_T30_median_traits.csv"
+)
 
-## END ACTUAL CODE
-
+for dataset in "${DATASETS[@]}"; do
+  read -r code bed fam pheno <<< "$dataset"
+  if [ "$1" = "dryrun" ]; then
+    echo Rscript 2.run_GWAS.R -b "$bed" -f "$fam" -p "$pheno" -s 7 -c 300 -o "$code"
+  else
+    Rscript 2.run_GWAS.R -b "$bed" -f "$fam" -p "$pheno" -s 7 -c 300 -o "$code" > "${code}_output.txt" 2> "${code}_errors.txt"
+  fi
+done
