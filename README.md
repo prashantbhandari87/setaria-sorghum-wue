@@ -16,20 +16,20 @@ Four traits are analyzed: **height**, **biomass**, **water used**, and **WUE.res
  
 ```
 wue-plant/
-├── R/                   # Shared R functions sourced by the analysis scripts
-├── SCRIPTS/             # Analysis pipeline, run in numbered order
+├── R/                   # R functions sourced by the analysis scripts
+├── SCRIPTS/             # Analysis pipeline
 │   ├── 00_MISC/             # Helpers, setup, and miscellaneous utilities
 │   ├── 01_PLANTCV/          # Image analysis: height and pixel area from Bellwether images
 │   ├── 02_WUE_TRAITS/       # Trait derivation, WUE.resid, outlier filtering, heritability
 │   ├── 03_GWA_MASH/         # GWA mapping (bigsnpr) and meta-analysis (mashr)
-│   ├── 04_SYNTENY/          # GENESPACE synteny: Setaria–Sorghum and 19-genome comparison
+│   ├── 04_SYNTENY/          # GENESPACE synteny: Setaria–Sorghum and 19-genomes comparison
 │   ├── 05_FDR/              # Permutation-based FDR and odds ratios for syntenic QTL
 │   └── 06_eQTL_MAPPING/     # cis-eQTL mapping of genes within scQTL
 ├── RAW-DATA/            # Input data (see "Data availability")
 ├── PLOTS/               # Figures produced by the scripts
 ├── citation.cff         # Citation metadata
 ├── LICENSE
-└── sorghumWUE.Rproj     # RStudio project file
+└── sorghumWUE.Rproj     
 ```
  
 ---
