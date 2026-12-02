@@ -24,8 +24,7 @@ library(data.table)
 library(pcvr)
 library(modelr)
 
-# Set the path to the folder containing your R script files
-folder_path <- "/shares/baxter/users/pbhandari/CUSTOM_FUNCTIONS"
+#folder_path <- "/shares/baxter/users/pbhandari/CUSTOM_FUNCTIONS" # source functions from this repo's R 
 
 # Source all files in the folder
 lapply(list.files(folder_path, pattern = "\\.R$", full.names = TRUE), source)
