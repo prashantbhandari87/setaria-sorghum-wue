@@ -24,7 +24,4 @@ All experiments: fill in the `DATASETS` list in `run_pheno_prep.sh`, then run it
 
 ## Data
 
-| Input | Source |
-|---|---|
-| PlantCV outputs | Generated in [`01_PLANTCV`](../01_PLANTCV), or download from <!-- TODO: link --> |
-| Watering data | <!-- TODO: link --> |
+Both PlantCV outputs and watering data have been deposited in [online](<link/>)
