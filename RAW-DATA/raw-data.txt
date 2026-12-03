@@ -1,6 +1,0 @@
-# the raw images data from high throughput phenotyping has been deoposited to this repo:
-
-# the plant cv outputs are here:
-
-# link to supplementary tables:
-
