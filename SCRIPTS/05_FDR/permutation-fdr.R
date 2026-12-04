@@ -6,7 +6,6 @@ library(data.table)
 library(future)
 library(furrr)
 
-# ---- Settings ----------------------------------------------------------------
 
 run_permutations <- FALSE   
 iter    <- 1000
@@ -21,7 +20,6 @@ synhits_file     <- "/path/to/setaria_vs_sorghum.synHits.txt"
 combbed_file     <- "/path/to/combBed.txt"
 perm_dir         <- "data"
 
-# Number of thinned SNPs per species and observed syntenic SNPs, per trait
 traits <- tribble(
   ~trait,       ~perm_file,                         ~n_sorghum, ~n_setaria, ~observed,
   "Height",     "height_perm.csv",                  15,         163,        14,
@@ -32,9 +30,6 @@ traits <- tribble(
 
 chrLengths <- fread(chr_lengths_file, data.table = FALSE)
 
-# ---- Functions ---------------------------------------------------------------
-
-# Genes within the LD window around a position
 process_biomart_for_pos4 <- function(file_path, pos_value, ld_per_mb_df, chrstring) {
   if (is.character(ld_per_mb_df)) {
     ld_per_mb_df <- fread(ld_per_mb_df, data.table = FALSE)
@@ -77,7 +72,6 @@ process_biomart_for_pos4 <- function(file_path, pos_value, ld_per_mb_df, chrstri
   }, error = function(e) NULL)
 }
 
-# Sorghum and Setaria genes with a syntenic partner in the other species' gene set
 find_overlaps <- function(genespace_file, combBed_file, sorghum_data, setaria_data) {
   tryCatch({
     genespace <- fread(genespace_file, data.table = FALSE)
@@ -103,7 +97,6 @@ find_overlaps <- function(genespace_file, combBed_file, sorghum_data, setaria_da
   }, error = function(e) NULL)
 }
 
-# One permutation: random positions in each species, then count syntenic SNPs
 run_code <- function(num_sorghum_markers, num_setaria_markers) {
   
   sorghum_df <- data.frame(marker = character(), chr.sorgh = numeric(), pos = numeric())
@@ -136,7 +129,6 @@ run_code <- function(num_sorghum_markers, num_setaria_markers) {
     n_distinct(results$overlap_setaria$queried_snp)
 }
 
-# ---- Permutations ------------------------------------------------------------
 
 if (run_permutations) {
   plan(multisession, workers = workers)
@@ -148,7 +140,6 @@ if (run_permutations) {
   }
 }
 
-# ---- FDR ---------------------------------------------------------------------
 
 fdr <- traits %>%
   rowwise() %>%
