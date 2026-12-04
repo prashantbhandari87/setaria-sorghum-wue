@@ -5,12 +5,11 @@ library(preprocessCore)
 
 sorghum_file <- "/path/to/formatted_sorghum_tpm_count.csv"
 setaria_file <- "/path/to/formatted_setaria_tpm_count.csv"
-scqtl_genes  <- NULL   # file with one gene ID per line; NULL keeps all genes
+scqtl_genes  <- NULL   
 out_dir      <- "."
 
 meta_cols <- c("genotype", "treatment", "replication")
 
-# Quantile-normalize within species and treatment, then median per genotype
 prep_expression <- function(file, species, drop_genotypes = character(0),
                             min_tpm = 1, min_frac = 0.05) {
   df <- unique(fread(file, data.table = FALSE))
