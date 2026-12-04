@@ -8,7 +8,7 @@ library(furrr)
 
 # ---- Settings ----------------------------------------------------------------
 
-run_permutations <- FALSE   # FALSE: use the permutation results in data/ (published values)
+run_permutations <- FALSE   
 iter    <- 1000
 workers <- 6
 
