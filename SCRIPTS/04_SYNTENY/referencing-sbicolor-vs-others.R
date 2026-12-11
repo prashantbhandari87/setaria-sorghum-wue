@@ -1,21 +1,15 @@
-# =============================================================================
-# Pairwise GENESPACE: Sorghum vs one other genome at a time.
-# Each pair runs in its own working directory under baseWd.
-# =============================================================================
+
 
 library(GENESPACE)
 library(parallel)
 
-# ------------------------------- CONFIG --------------------------------------
 
 genomeRepo       <- "/scratch/rawGenomes"
 path2mcscanx     <- "/shares/baxter/users/pbhandari/MCScanX"
 orthofinder_path <- "/shares/baxter/users/pbhandari/OrthoFinder_source/orthofinder.py"
 
-# Parent directory that will hold one sub-directory per pairwise run.
 baseWd <- "/scratch/genespace_pairwise"
 
-# Reference genome (must match the directory / ID used by parse_annotations).
 reference <- "Sviridisv4"
 
 # Every genome to compare Sorghum against, one at a time.
@@ -37,7 +31,6 @@ nCores <- max(1, detectCores() - 1)
 
 dir.create(baseWd, showWarnings = FALSE, recursive = TRUE)
 
-# ------------------------------- RUN LOOP ------------------------------------
 
 for (other in others) {
   
