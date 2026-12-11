@@ -2,7 +2,6 @@
 
 Maps expression QTL for genes in scQTL, using gene expression as the phenotype, to help prioritize candidate genes.
 
-## Expression phenotypes
 
 `1.prep_expression.R` turns RNA-seq TPM values into phenotype files for mapping. For each species and treatment, expression is quantile-normalized across samples, and the median value per genotype is used as the phenotype for each gene.
 
