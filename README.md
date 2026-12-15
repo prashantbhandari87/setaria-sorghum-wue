@@ -17,18 +17,15 @@ Height, biomass, water used and WUE.resid were measured in *Setaria viridis* and
 
 Shared R functions are in `R/`.
 
-## Requirements
 
-- **R (≥ 4.2):** `tidyverse`, `data.table`, `pcvr`, `dtwclust`, `bigsnpr`, `mashr`, `GENESPACE`, `preprocessCore`
-- **Other tools:** PlantCV v4.0, OrthoFinder, MCScanX
 
 ## Data
 
 | Data | Source |
 |---|---|
-| Bellwether images and PlantCV traits | <!-- TODO: link --> |
-| Setaria genotypes (SDP) | Mamidi et al. (2020) |
-| Sorghum genotypes (BAP / Gates) | Brenton et al. (2016); Morris et al. (2026) |
+| Bellwether images | https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD4637 |
+| Setaria genotypes (SDP) | [Mamidi et al. (2020)](https://doi.org/10.1038/s41587-020-0681-2)
+| Sorghum genotypes (BAP / Gates) | [Brenton et al. (2016)](https://doi.org/10.1534/genetics.115.183947); [Morris et al. (2026)](https://doi.org/10.1038/s41586-026-10229-9) |
 | RNA-seq | JGI Genome Portal, Project IDs - 1255697, 1260374, 1260376, 1260378, 1260380, 1260382, 1260384, 1260386 |
 | Reference genomes | Phytozome: *S. viridis* v4.1, *S. bicolor* v5.1 |
 
