@@ -1,6 +1,12 @@
 #!/usr/bin/env Rscript
 
 library(optparse)
+library(tidyverse)
+library(arrow)
+library(bigsnpr)
+library(data.table)
+library(pcvr)
+library(modelr)
 
 option_list = list(
   make_option(c("-p", "--pcvfile"), type="character", help="Path to pcv file"),
@@ -17,12 +23,7 @@ projectcode <- opt$projectcode
 scratch <- Sys.getenv("scratch")
 outmain <-  Sys.getenv("outmain")
 
-library(tidyverse)
-library(arrow)
-library(bigsnpr)
-library(data.table)
-library(pcvr)
-library(modelr)
+
 
 #folder_path <- "/shares/baxter/users/pbhandari/CUSTOM_FUNCTIONS" # source functions from this repo's R 
 
