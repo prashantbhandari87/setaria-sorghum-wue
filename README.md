@@ -26,8 +26,8 @@ Shared R functions are in `R/`.
 | Bellwether images | https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD4637 |
 | Setaria genotypes (SDP) | [Mamidi et al. (2020)](https://doi.org/10.1038/s41587-020-0681-2)
 | Sorghum genotypes (BAP / Gates) | [Brenton et al. (2016)](https://doi.org/10.1534/genetics.115.183947); [Morris et al. (2026)](https://doi.org/10.1038/s41586-026-10229-9) |
-| RNA-seq | JGI Genome Portal, Project IDs - 1255697, 1260374, 1260376, 1260378, 1260380, 1260382, 1260384, 1260386 |
-| Reference genomes | Phytozome: *S. viridis* v4.1, *S. bicolor* v5.1 |
+| RNA-seq | https://data.jgi.doe.gov/, JGI Project IDs - 1255697, 1260374, 1260376, 1260378, 1260380, 1260382, 1260384, 1260386 |
+| Reference genomes | [Phytozome](https://phytozome-next.jgi.doe.gov/): *S. viridis* v4.1, *S. bicolor* v5.1 |
 
 ## Citation
 
