@@ -27,11 +27,6 @@ scQTL detection:
 quarto render snps-to-genes-exploratory.qmd
 ```
 
-## Requirements
-
-- R packages: `GENESPACE`, `mashr`, `base R`, `tidyverse`, `data.table`, `furrr`, `collapse`, `kableExtra`, `tinytable`
-- External tools: OrthoFinder, MCScanX
-- Quarto, to render the `.qmd`
 
 ## Data
 
