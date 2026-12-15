@@ -9,18 +9,13 @@ Maps expression QTL for genes in scQTL, using gene expression as the phenotype, 
 Each gene's expression is mapped with the same GWA script used for the plant traits ([`03_GWA_MASH`](../03_GWA_MASH)). A gene is considered to have a cis-eQTL when a significant SNP lies near the gene (150kb and 500kb from the gene in Sorghum and Setaria, respectively).
 
 ## Session info
- 
-| Step | Package |
-|---|---|
-| `1.prep_expression.R` | `preprocessCore` 1.74.0 |
-| Mapping | Same session as GWA mapping (below) |
- 
 <details>
-<summary><code>2.run_GWAS.R</code></summary>
+
  
 ```
 R version 4.3.0
- 
+ | `1.prep_expression.R` | `preprocessCore` 1.74.0 |
+
 attached base packages:
 [1] stats     graphics  grDevices utils     datasets  methods   base
  
