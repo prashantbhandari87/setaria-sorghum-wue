@@ -1,1 +1,103 @@
-
+cff-version: 1.2.0
+message: "If you use this repository, please cite the preprint below."
+title: "Code and data for: Tag-teaming to map a tough trait"
+authors:
+  - family-names: Bhandari
+    given-names: Prashant
+  - family-names: Luebbert
+    given-names: Collin
+  - family-names: Agnew
+    given-names: Erica
+  - family-names: Ziegler
+    given-names: Gregory
+  - family-names: Ozersky
+    given-names: Philip
+  - family-names: Jiang
+    given-names: Hui
+  - family-names: Feldman
+    given-names: Max J
+  - family-names: Chavez
+    given-names: Leonardo
+  - family-names: Connelly
+    given-names: Louis
+  - family-names: Hubbard
+    given-names: Allen H
+  - family-names: Ellsworth
+    given-names: Patrick
+  - family-names: Darnell
+    given-names: Melinda
+  - family-names: Barrett
+    given-names: Jennifer
+  - family-names: Fahlgren
+    given-names: Noah
+  - family-names: Banan
+    given-names: Darshi
+  - family-names: Lovell
+    given-names: John T
+  - family-names: Schmutz
+    given-names: Jeremy
+  - family-names: Leakey
+    given-names: Andrew
+  - family-names: Cousins
+    given-names: Asaph
+  - family-names: Mockler
+    given-names: Todd C
+  - family-names: Shakoor
+    given-names: Nadia
+  - family-names: Baxter
+    given-names: Ivan
+preferred-citation:
+  type: article
+  title: "Tag-teaming to map a tough trait: Multiple syntenically conserved QTL underlie water use efficiency in Setaria and Sorghum"
+  authors:
+    - family-names: Bhandari
+      given-names: Prashant
+    - family-names: Luebbert
+      given-names: Collin
+    - family-names: Agnew
+      given-names: Erica
+    - family-names: Ziegler
+      given-names: Gregory
+    - family-names: Ozersky
+      given-names: Philip
+    - family-names: Jiang
+      given-names: Hui
+    - family-names: Feldman
+      given-names: Max J
+    - family-names: Chavez
+      given-names: Leonardo
+    - family-names: Connelly
+      given-names: Louis
+    - family-names: Hubbard
+      given-names: Allen H
+    - family-names: Ellsworth
+      given-names: Patrick
+    - family-names: Darnell
+      given-names: Melinda
+    - family-names: Barrett
+      given-names: Jennifer
+    - family-names: Fahlgren
+      given-names: Noah
+    - family-names: Banan
+      given-names: Darshi
+    - family-names: Lovell
+      given-names: John T
+    - family-names: Schmutz
+      given-names: Jeremy
+    - family-names: Leakey
+      given-names: Andrew
+    - family-names: Cousins
+      given-names: Asaph
+    - family-names: Mockler
+      given-names: Todd C
+    - family-names: Shakoor
+      given-names: Nadia
+    - family-names: Baxter
+      given-names: Ivan
+  journal: bioRxiv
+  publisher:
+    name: Cold Spring Harbor Laboratory
+  year: 2026
+  doi: 10.64898/2026.12.18.774929
+  url: "https://www.biorxiv.org/content/early/2026/12/21/2026.12.18.774929"
+  notes: Preprint
