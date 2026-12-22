@@ -4,7 +4,7 @@ Code for *Tag-teaming to map a tough trait: Multiple syntenically conserved QTL 
 
 Height, biomass, water used and WUE.resid were measured in *Setaria viridis* and *Sorghum bicolor* across 10 experiments on the Bellwether Phenotyping Facility (Donald Danforth Plant Science Center), mapped by GWA and MASH, and compared across species using synteny.
 
-(preprint)[https://www.biorxiv.org/content/10.64898/2026.12.18.774929v1]
+[preprint](https://www.biorxiv.org/content/10.64898/2026.12.18.774929v1)
 
 ## Pipeline
 
